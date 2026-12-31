@@ -3,8 +3,8 @@
 # Template for Casks/megatron.rb in Megatron-HQ/homebrew-tap. homebrew-tap.yml substitutes the
 # version and sha256 placeholders from each published release; don't hand-edit the tap's copy.
 cask "megatron" do
-  version "0.9.0"
-  sha256 "ee1b2266a84c8db58f3c72f09ae764c6fc6f1109b9d0bdd352d7640989376c4b"
+  version "0.11.0"
+  sha256 "8798993f03c68d0607e9ac6b030ece68c08543b2f0f4837a0a968aabd2bd90c5"
 
   url "https://github.com/Megatron-HQ/Megatron/releases/download/v#{version}/megatron-#{version}-mac.zip"
   name "Megatron"
